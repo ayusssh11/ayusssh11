@@ -42,7 +42,6 @@ I'm a 2nd-year BCA student at IPEC, a passionate Product Engineer, and a builder
   <img src="https://github-readme-stats.vercel.app/api?username=ayusssh11&show_icons=true&theme=radium" alt="Ayush's GitHub Stats" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayusssh11&layout=compact&theme=radium" alt="Top Languages" width="48%" />
 </p>
-
 ---
 
 ### 📫 Let's Connect!
@@ -50,5 +49,5 @@ I'm a 2nd-year BCA student at IPEC, a passionate Product Engineer, and a builder
 <p align="left">
 <a href="https://www.linkedin.com/in/ayush-chauhan-95155632a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
 <a href="https://instagram.com/ayusssh111" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-<a href="https://youtube.com/@ayusssh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a>
+<a href="https://youtube.com/@ayusssh111" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a>
 </p>
